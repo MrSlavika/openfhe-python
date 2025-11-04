@@ -1,6 +1,3 @@
-cmake_minimum_required (VERSION 3.16.3)
-
-project (OpenFHE-Python)
 
 set(OPENFHE_PYTHON_VERSION_MAJOR 1)
 set(OPENFHE_PYTHON_VERSION_MINOR 4)
@@ -66,7 +63,7 @@ endif()
 if(APPLE)
     set(CMAKE_CXX_VISIBILITY_PRESET default)
 endif()
-add_subdirectory(openfhe-development)
+
 set(OPENFHE_SOURCE_DIR ${CMAKE_SOURCE_DIR}/openfhe-development)
 set(OPENFHE_BINARY_DIR ${CMAKE_BINARY_DIR}/openfhe-development)
 include_directories(${OPENFHE_SOURCE_DIR}/src/core/include)
